@@ -1,0 +1,13 @@
+{
+  "Árbol de decisión": {
+    "class_weight": "balanced",
+    "max_depth": null,
+    "min_samples_leaf": 100
+  },
+  "Random Forest": {
+    "class_weight": "balanced",
+    "max_depth": null,
+    "min_samples_leaf": 20,
+    "n_estimators": 400
+  }
+}

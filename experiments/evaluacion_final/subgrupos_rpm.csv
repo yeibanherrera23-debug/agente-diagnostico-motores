@@ -1,0 +1,4 @@
+tercil_rpm,registros,porcentaje_defectuoso,f1_macro,recall_defectuoso
+bajas,1013,78.0,0.5023,0.9684
+medias,921,62.9,0.5801,0.6839
+altas,997,48.0,0.5535,0.3111

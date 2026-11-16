@@ -1,0 +1,5 @@
+modelo,f1_macro_media,f1_macro_desv,auc_media,auc_desv,recall_defectuoso_media,recall_defectuoso_desv,exactitud_media,exactitud_desv
+Clase predominante,0.3867,0.0001,0.5,0.0,1.0,0.0,0.6305,0.0002
+Regresión logística,0.576,0.0068,0.6881,0.0083,0.8749,0.0109,0.6595,0.0063
+Árbol de decisión,0.619,0.0058,0.6778,0.0062,0.609,0.0177,0.6267,0.0072
+Random Forest,0.6388,0.0041,0.701,0.0062,0.6479,0.0067,0.649,0.0044

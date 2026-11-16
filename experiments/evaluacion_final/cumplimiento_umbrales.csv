@@ -1,0 +1,6 @@
+criterio,valor,cumple
+"F1-macro >= 0,60",0.6393,True
+"Mejora de F1-macro >= 0,05 sobre la mejor línea base",0.0024,False
+"AUC-ROC >= 0,65",0.6989,True
+"Recall defectuoso >= 0,70",0.7089,True
+"Brecha de F1-macro entre terciles de RPM <= 0,10",0.0778,True
