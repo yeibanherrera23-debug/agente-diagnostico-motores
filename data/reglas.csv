@@ -1,0 +1,21 @@
+regla,sintomas,sistema,causa,revisar
+R01,humo negro,combustible,exceso de combustible o falta de aire en la cámara de combustión por filtro de aire obstruido,inyectores; filtro de aire
+R02,pérdida de potencia,combustible,uno o más inyectores sin trabajar bien o presión baja de combustible,inyectores; bomba de inyección; bomba de transferencia
+R03,ralentí inestable,combustible,uno o más inyectores sin trabajar bien o presión baja de combustible,inyectores; bomba de inyección; bomba de transferencia
+R04,pérdida de potencia; ralentí inestable,combustible,falla de inyección o presión baja de combustible,inyectores; bomba de inyección; bomba de transferencia
+R05,arranque difícil,combustible,el combustible no llega al sistema de inyección,suministro de combustible; bomba de transferencia; bujías de precalentamiento y su alimentación eléctrica
+R06,humo azul,lubricación,aceite quemándose en la cámara de combustión,anillos de pistón; válvulas y sellos de válvula; turbocompresor
+R07,consumo de aceite,lubricación,aceite pasando a la combustión o al escape,anillos de pistón; sellos de válvula; turbocompresor
+R08,humo azul; consumo de aceite,lubricación,anillos de pistón desgastados o turbocompresor dañado que pasa aceite al escape,anillos de pistón; turbocompresor; válvulas y sellos de válvula
+R09,recalentamiento,enfriamiento,falla en el sistema de enfriamiento,bomba de agua; radiador; ventilador y tensión de correas; válvula termostática; nivel de refrigerante; empaque de culata
+R10,pérdida de refrigerante,enfriamiento,falta de refrigerante en el sistema por fuga o empaque de culata quemado,nivel de refrigerante; fugas; empaque de culata
+R11,recalentamiento; pérdida de refrigerante,enfriamiento,falta de refrigerante o empaque de culata quemado,nivel de refrigerante; fugas; empaque de culata
+R12,humo blanco,enfriamiento,refrigerante entrando a la cámara de combustión de uno o más cilindros,empaque de culata; culata; camisas
+R13,presión de aceite baja,lubricación,bomba de aceite dañada o aceite sin viscosidad,bomba de aceite; nivel y estado del aceite en la varilla y el tapón del cárter; manómetro de presión de aceite
+R14,aceite diluido con combustible,combustible,fuga interna de la bomba de inyección o retenedor del piñón de la bomba dañado,bomba de inyección; retenedor del piñón de la bomba de inyección
+R15,presión de aceite baja; aceite diluido con combustible,combustible,aceite sin viscosidad por combustible que pasa al cárter desde la bomba de inyección,bomba de inyección; retenedor del piñón de la bomba de inyección; cambio de aceite
+R16,aceite lechoso o espumoso,enfriamiento,agua mezclada con el aceite por empaque de culata o intercambiador de calor dañado,empaque de culata; intercambiador de calor (enfriador de aceite) y sus sellos
+R17,presión de aceite baja; aceite lechoso o espumoso,enfriamiento,aceite sin viscosidad por agua que entra al cárter,empaque de culata; intercambiador de calor (enfriador de aceite) y sus sellos; cambio de aceite
+R18,aceite en el refrigerante,enfriamiento,intercambiador de calor con sellos o conductos rotos o empaque de culata dañado,intercambiador de calor (enfriador de aceite) y sus sellos; empaque de culata
+R19,ruido o golpeteo en el motor,combustible,inyector o cilindro que no está trabajando bien,inyectores; compresión del cilindro; bielas; válvulas; balancines; piñones
+R20,consumo alto de combustible,combustible,inyectores abiertos o goteando,inyectores
