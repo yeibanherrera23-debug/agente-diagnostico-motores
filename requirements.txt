@@ -19,3 +19,6 @@ seaborn==0.13.2
 
 # Núcleo de Jupyter que permite ejecutar los notebooks de notebooks/ desde VS Code
 ipykernel==6.30.1
+
+# Prototipo web del agente (app con los dos módulos)
+streamlit==1.50.0
