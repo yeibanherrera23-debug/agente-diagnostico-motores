@@ -6,8 +6,8 @@ Registro del uso de herramientas de IA generativa durante el proyecto *Agente in
 
 | Integrante | Pasos a cargo |
 |---|---|
-| Yeiban Camilo Herrera Pérez | Repositorio y entorno, exploración de datos, base de reglas, modelos, evaluación final y prototipo (pasos 1, 2, 6, 7, 8 y 9) |
-| Valerie Jireth Pájaro Fernández | Propuesta del Hito 1 y página de avance del Hito 2 (pasos 0 y 5) |
+| Yeiban Camilo Herrera Pérez | Repositorio y entorno, exploración de datos, base de reglas, modelos, evaluación final y prototipo (pasos 1, 2, 7, 8 y 9) |
+| Valerie Jireth Pájaro Fernández | Propuesta del Hito 1 y página de avance del Hito 2 (pasos 0, 6 y 5) |
 | Salvador Simarra Cassiani | Partición y líneas base, y casos de prueba del módulo de reglas (pasos 3, 4 y 8) |
 
 ## Herramientas utilizadas
@@ -63,3 +63,42 @@ Registro del uso de herramientas de IA generativa durante el proyecto *Agente in
 | Para qué se usó | Corregir un error de la app al mostrar la explicación del módulo 2 |
 | Qué se aceptó, modificó o descartó | Se modificó la gráfica de importancia de variables: se cambió `st.bar_chart` (que usa la librería Altair, incompatible con Python 3.14) por una gráfica de matplotlib |
 | Cómo se verificó | Ejecución de la app en Windows con Python 3.14; la sección de explicación se muestra sin errores |
+### Entrada 6 · 2026-11-26
+
+| Campo | Detalle |
+|---|---|
+| Integrante | Valerie Jireth Pajaro Fernandez |
+| Herramienta | Claude |
+| Para qué se usó | Confirmar que el proyecto fuera adecuado para el curso: que el alcance (dos módulos y motores automotrices) y el conjunto de datos de Kaggle se ajustaran a la ruta C y a lo que requiere la guía |
+| Qué se aceptó, modificó o descartó | Se aceptó la ruta C como principal y la ruta B como adicional. Se eliminaron las cifras del conjunto de datos obtenidas de copias externas |
+| Cómo se verificó | Se examinó el archivo `engine_data.csv`: registros, balance de clases (63,05 % defectuosos), valores nulos, duplicados y atípicos. El equipo decidió los umbrales |
+
+### Entrada 7 · 2026-11-26
+
+| Campo | Detalle |
+|---|---|
+| Integrante | Salvador Simarra Cassiani |
+| Herramienta | Claude |
+| Para qué se usó | Preparar el entorno (carpeta aparte, entorno virtual e instalación) y escribir el notebook `02_particion_y_lineas_base.ipynb`: partición estratificada sin fuga de datos con semilla 42 y dos líneas base (clase predominante y regresión logística con estandarización dentro de un Pipeline), con validación cruzada de 5 pliegues solo sobre entrenamiento |
+| Qué se aceptó, modificó o descartó | Se desarrolló el código con las conclusiones de las cifras obtenidas. Se usó Command Prompt en lugar de PowerShell para activar el entorno, por la restricción de scripts de Windows |
+| Cómo se verificó | Se ejecutó cada celda y se comprobó la salida esperada (19.535 filas; partición de 13.674, 2.930 y 2.931 registros; F1-macro de 0,387 y 0,576; AUC de 0,500 y 0,688; recall de 0,875). Se reinició el kernel y se ejecutó todo desde cero |
+
+### Entrada 8 · 2026-11-26
+
+| Campo | Detalle |
+|---|---|
+| Integrante | Salvador Simarra Cassiani |
+| Herramienta | Claude |
+| Para qué se usó | Buscar fuentes de diagnóstico de motores y construir 20 casos de prueba para el módulo de reglas |
+| Qué se aceptó, modificó o descartó | Se usaron seis fuentes (IPD, 2009; Perkins, 2025; UTI, 2026; Diesel Pro Power, 2025, sobre presión de aceite; HVI, 2026; y el manual de taller del Ford Mustang 2014, sección 303-00). Se descartaron tres: la guía Cummins de Diesel Pro Power por redundante, AA1Car por no tener fecha y el manual técnico del ejército porque solo se vio su índice de fallas |
+
+
+### Entrada 9 · 2026-11-26
+
+| Campo | Detalle |
+|---|---|
+| Integrante | Salvador Simarra Cassiani |
+| Herramienta | Claude |
+| Para qué se usó | Buscar fuentes de relevancia sobre el costo de las paradas no programadas y referencias para el apoyo documentado |
+| Qué se aceptó, modificó o descartó | Se aprobaron las siete referencias propuestas (Russell y Norvig; Jardine et al.; Carvalho et al.; Vergara et al.; Zheng et al.; Ahmad et al.; Breiman) y el informe de Siemens (2024) como fuente de relevancia. Los párrafos redactados se usan como guía de contenido y el texto final lo redacta el estudiante con sus propias palabras |
+| Cómo se verificó | Se abrieron las páginas de cada fuente para comprobar autores, revista y año, y se contrastaron las cifras de Siemens en el PDF original (2,3 millones de dólares por hora en la industria automotriz; 1,4 billones de dólares anuales, el 11 % de los ingresos de las 500 mayores empresas). Limitaciones: de Zheng solo se vio el resumen, para Ahmad no se encontró DOI y el DOI de Vergara proviene de la propuesta |
